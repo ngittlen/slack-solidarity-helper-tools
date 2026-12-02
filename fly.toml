@@ -45,4 +45,4 @@ primary_region = 'ord'
   # 1 shared CPU's 6.25% baseline barely covered normal traffic, so credit
   # never rebuilt after a deploy and a manual sync drained it into throttling
   # (2026-10-24). 2 CPUs double the baseline and the burst pool.
-  cpus = 2
+  cpus = 1
